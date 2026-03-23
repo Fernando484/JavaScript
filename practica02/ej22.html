@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>
+        ej22
+    </title>
+    <style>
+        #cabecera {
+            background-color: brown;
+            text-align: center;
+        }
+
+        div.intro .texto {
+            color: blue;
+            background-color: blueviolet;
+            text-align: center;
+        }
+        .intro.uno {
+            color: yellowgreen;
+            background-color: black;
+        }
+
+        p.bonito, p.feo {
+            color: cadetblue;
+            background-color: black;
+            text-align: justify;
+        }
+
+        p#patata {
+            text-align: center;
+            color: red;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1 id="cabecera">Título</h1>
+    <div class="intro">
+        <p class="texto">Primer párrafo</p>
+    </div>
+    <p class="intro uno">Párrafo de la classe intro y uno</p>
+    <div class="bonito">
+        <p>Este párrafo no tiene ningún estilo</p>
+        <p class="feo">Este es un párrafo feo</p>
+    </div>
+    <div class="intro uno">
+        <p class="bonito">Este párrafo es hijo desciende de la clase intro y uno pero es de clase bonito</p>
+    </div>
+    <p class="intro texto">Párrafo de clase intro y texto al que no se le aplica ninguna regla porque la clase intro no es de un div</p>
+    <div class="bonito">
+        <p>Párrafo sin estilo</p>
+    </div>
+    <h2 id="patata">Este título no tine estilo</h2>
+</body>
+</html>

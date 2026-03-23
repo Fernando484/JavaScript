@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <title>landing</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <style>
+            .header{
+                background-color: #247BA0;
+                color: black;
+            }
+
+            h1{
+                margin: 10px 10px 10px 10px;
+            }
+            .cell{
+                border: 10px solid black;
+            }
+
+            .carousel-inner img {
+                max-height: 500px;
+            }
+
+            .carousel-inner{
+                height: 500px;
+            }
+
+            .carousel-item img {
+                width: 100%;       /* Adaptarse al ancho del carrusel */
+                height: auto;      /* Mantener la proporción */
+            }
+
+            body{
+                background-color: #E2E2E2;
+                color: black;
+            }
+
+            .footer{
+                background-color: #605F5E;
+                color: white;
+            }
+
+            .menu{
+                background-color: #FB3640;
+                color: black;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="container-fluid">
+           <div class="row justify-content-center header">
+               <div class="col-md-3">
+                    <h1>RenovaHogar</h1> 
+               </div> 
+           </div>
+           <div class="menu row">
+                <div class="btn-group" role="group" aria-label="Basic example">
+                    <button type="button" class="btn">Inicio</button>
+                    <button type="button" class="btn">Proyectos</button>
+                    <button type="button" class="btn">Decoración</button>
+                </div>
+           </div>
+           <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <p>Somos una empresa de decoración con más de 20 años de experiencia. Transformamos tus espacios con estilo y funcionalidad.Descubre soluciones innovadoras en decoración y reformas, adaptadas a tus necesidades y gustos. Dale vida a tus ambientes con diseños únicos y modernos. ¡Hacemos de tu hogar un lugar especial!
+                    </p>
+                </div>
+           </div>
+            <div id="carousel01" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./images/Decoración1.jpg" class="d-block w-100" alt="Decoración1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/Decoración2.jpg" class="d-block w-100" alt="Decoración2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./images/Decoración3.jpg" class="d-block w-100" alt="Decoración3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel01" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel01" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-5">
+                    <h3>Suscríbete a nuestro newsletter</h3>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <label for="email">Dirección de correo electrónico</label>
+                        <input type="text" id="email" name="email" class="form-control">
+                        <input type="submit">
+                    </form>
+                </div>
+            </div>
+            <div class="footer row">
+                <div class="col-md-3">
+                    <p>&copy; 2025 RenovaHogar. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-3">
+                    <p>Nuestras redes sociales:<br>
+                        <ul>
+                            <li>Instagram</li>
+                            <li>X</li>
+                            <li>Facebook</li>
+                        </ul>
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <p>
+                        Contacto:
+                        <a href="mailto:info@renovahogar.com">info@renovahogar.com</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
